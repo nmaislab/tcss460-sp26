@@ -1,0 +1,16 @@
+site_name: TCSS 460 Summer 2026
+site_url: https://nmaislab.github.io/tcss460-sp26/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Course Schedule: schedule.md
+  - Assignments: assignments.md
+  - Resources: resources.md
